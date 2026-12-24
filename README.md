@@ -63,10 +63,12 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0860-lemonade-change](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0860-lemonade-change) |
 | [0055-jump-game](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0078-subsets) |
+| [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 ## Two Pointers
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0455-assign-cookies) |
+| [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 ## Greedy
 |  |
 | ------- |
@@ -78,10 +80,12 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | ------- |
 | [0455-assign-cookies](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0455-assign-cookies) |
 | [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
+| [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0455-assign-cookies) |
+| [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -102,4 +106,5 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
+| [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
