@@ -77,6 +77,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0455-assign-cookies) |
+| [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
 ## Quicksort
 |  |
 | ------- |
@@ -93,4 +94,12 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0078-subsets) |
+## String
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
