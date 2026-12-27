@@ -102,9 +102,18 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
+| [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
 | [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
