@@ -103,6 +103,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1859-sorting-the-sentence) |
 | [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -112,6 +113,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
