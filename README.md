@@ -125,14 +125,21 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
