@@ -127,6 +127,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -134,6 +135,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -141,9 +143,11 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0144-binary-tree-preorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
