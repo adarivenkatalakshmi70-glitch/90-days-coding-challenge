@@ -114,8 +114,21 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | ------- |
 | [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0020-valid-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
