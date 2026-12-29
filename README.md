@@ -128,6 +128,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -144,10 +145,15 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
