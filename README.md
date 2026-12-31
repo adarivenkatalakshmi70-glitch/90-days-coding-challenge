@@ -64,6 +64,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0055-jump-game](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0078-subsets) |
 | [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
+| [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
 ## Two Pointers
 |  |
 | ------- |
@@ -139,6 +140,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -156,10 +158,19 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0100-same-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0701-insert-into-a-binary-search-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0700-search-in-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0450-delete-node-in-a-bst) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
