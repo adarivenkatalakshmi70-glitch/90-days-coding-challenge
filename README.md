@@ -65,6 +65,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 | [0078-subsets](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0078-subsets) |
 | [0075-sort-colors](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0075-sort-colors) |
 | [0200-number-of-islands](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0200-number-of-islands) |
+| [0152-maximum-product-subarray](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0152-maximum-product-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +92,7 @@ Consistency is better when shared! Feel free to star ⭐ this repository if you 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0055-jump-game) |
+| [0152-maximum-product-subarray](https://github.com/adarivenkatalakshmi70-glitch/90-days-coding-challenge/tree/master/0152-maximum-product-subarray) |
 ## Backtracking
 |  |
 | ------- |
